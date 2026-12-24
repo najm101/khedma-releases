@@ -11,8 +11,6 @@ Khedma is a self-service Point-of-Sale (POS) application designed to make the do
 
 ---
 
-## 🎥 Video Showcase
-A video demonstrating the donation flow, UI screens, and kiosk interaction will be available here:
+## Try it in your browser
 
-https://github.com/user-attachments/assets/5747d7f2-6f43-4218-ab9d-40d73dcfa910
-
+**[Open the demo](https://najm101.github.io/khedma-releases/)**. Nothing to install, made-up data, and no payment is taken.
